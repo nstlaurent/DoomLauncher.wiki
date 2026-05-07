@@ -1,5 +1,5 @@
 # Design Principles
-* **Seamless, opinionated, intuitive and safe for new users**
+* **Opinionated, intuitive and safe for new users**
   * Don't use jargon like "iwads" "source port" etc without explanation
   * Sensible defaults ship out of the box
   * Don't expose user to choices that they aren't likely to understand or need
