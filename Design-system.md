@@ -31,9 +31,4 @@
 | Disney+ | Rounded corners | Drop shadow | Animated enlarge, heavy outline | None | Go to page | Title (part of image) | None | 
 | Spotify | Rounded corners | None | Lightened background, controls appear | Play button | Go to page | Title (Bold, white, left) | Author (grey, left) |
 
-# Basic / Advanced features analysis
-## Tile context menu
-| Feature | Basic/Advanced | Comment |
-| ------- | -------------- | ------- |
-| View text file | Advanced | |
 
