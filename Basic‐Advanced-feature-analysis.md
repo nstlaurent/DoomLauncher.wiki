@@ -7,71 +7,77 @@ Generally a feature is "advanced" if:
 * Requires knowledge of, or fiddling with the file system or archive structure
 
 # Main screen
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| Basic search | Basic | |
-| Advanced search - select fields, Include All | Advanced | Users should rarely need this. |
-| Tags sidebar | Basic | |
-| Play button | Basic | |
-| Downloads button | Basic | |
-| Update Available button | Basic | |
-| Game file count | Basic | |
+| Basic search | | |
+| Advanced search - select fields, Include All | 😈 | Users should rarely need this. |
+| Tags sidebar | | |
+| Play button | | |
+| Downloads button | | |
+| Update Available button | | |
+| Game file count | | |
 
 # Grid view
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| Column sort | Basic |  |
-| Column resize | Basic | |
+| Column sort | |  |
+| Column resize | | |
 
 # Tile view
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| Choose page size | Basic |  |
-| Page navigation | Basic |  |
+| Choose page size | |  |
+| Page navigation | |  |
 
 # Tile context menu
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| View text file | Advanced | While some WADs contain essential information in the text, we already get most of it through the sync process |
-| Open Archive | Advanced | Looking inside archives shouldn't usually be necessary, we already sync most of the useful information |
-| Play | Basic |  |
-| Edit | Advanced | While occasionally unavoidable, this is rarely necessary, especially as syncing gets better |
-| Resync | Basic | This is a familiar concept to most users and is sometimes necessary |
-| Resync (Ignore Titlepic) | Advanced | Seems to be a fairly specific usecase? Not sure about the motivation |
-| Update Metadata | Advanced | Users should almost never have to do this. It's a fairly dangerous feature that permanently alters the WAD file |
-| Sort by | Basic |  |
-| Tag | Basic | |
-| Utility | Advanced | Most users will never need utilities like SLADE |
-| Delete | Basic |  | 
-| Rename | Advanced | This is occasionally necessary to separate two WADs that coincidentally have the same name, or two different versions of the same WAD. | 
-| Generate Text File | Advanced | Users should almost never need to do this. |
-| Cumulative statistics | Basic | Yay! Everyone loves stats. |
-| Create shortcut | Basic |  |
-| Create Autoplay shortcut | Basic |  |
+| View text file | 😈| While some WADs contain essential information in the text, we already get most of it through the sync process |
+| Open Archive | 😈| Looking inside archives shouldn't usually be necessary, we already sync most of the useful information |
+| Play | |  |
+| Edit | 😈| While occasionally unavoidable, this is rarely necessary, especially as syncing gets better |
+| Resync | | This is a familiar concept to most users and is sometimes necessary |
+| Resync (Ignore Titlepic) | 😈| Seems to be a fairly specific usecase? Not sure about the motivation |
+| Update Metadata | 😈 | Users should almost never have to do this. It's a fairly dangerous feature that permanently alters the WAD file |
+| Sort by | |  |
+| Tag | | |
+| Utility | 😈| Most users will never need utilities like SLADE |
+| Delete | |  | 
+| Rename | 😈 | This is occasionally necessary to separate two WADs that coincidentally have the same name, or two different versions of the same WAD. | 
+| Generate Text File | 😈| Users should almost never need to do this. |
+| Cumulative statistics | | Yay! Everyone loves stats. |
+| Create shortcut | |  |
+| Create Autoplay shortcut | |  |
 
 # Sidebar
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| Title pic & screenshot carousel | Basic | Awesome | 
-| Stats | Basic | Awesome | 
-| Description | Basic | |
+| Title pic & screenshot carousel | | Awesome | 
+| Stats | | Awesome | 
+| Description | | |
 
 # Files panel
-| Feature | Basic/Advanced | Comment |
+| Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
-| Screenshots | Basic | Awesome | 
-| Demos | Advanced | This is cool but probably of limited interest to most |
-| Saved games | Basic | |
-| Statistics | Advanced | This level of detail is getting into expert territory | 
-| Export screenshots | Basic | Image files are useful outside of the app |
-| Export demos/saves | Advanced | Most users will not need these outside of the app | 
-| Export all | Advanced | Not sure of the use case, backups maybe? | 
-| Delete file | Basic | |
-| Add file | Advanced | Users should not generally need to introduce files from the outside |
-| Open image | Basic | Awesome |
-| Open demos/saves | Advanced | Normally all you want to do with these is run them in-app |
-
-
+| Screenshots | | Awesome | 
+| Demos | 😈 | This is cool but probably of limited interest to most |
+| Saved games | | |
+| Statistics | 😈| This level of detail is getting into expert territory | 
+| Export screenshots | | Images are useful outside app |
+| Export demos/saves | 😈 | Demos/saves rarely useful outside app | 
+| Export all | 😈 | Not sure of the use case, backups maybe? | 
+| Delete file | | |
+| Add file | 😈 | Users should not generally need to introduce files from the outside |
+| Open screenshot | | Full screen viewer, awesome |
+| Open demos/saves | 😈| Demos/saves rarely useful outside app |
+| Edit file | 😈 | Most users shouldn't need to worry about this | 
+| Change file order | 😈 | Aesthetic choice for screenshots which affects which one gets picked for the thumbnail if there are no other thumbnail images. Bit obscure |
+| Set First | 😈 | As above |
+| Copy screenshot | | Images are useful outside app |
+| Copy demos/saves | 😈 | Demos/saves rarely useful outside app |
+| Copy All screenshots | | Images are useful outside app |
+| Copy All demos/saves | 😈 | Demos/saves rarely useful outside app |
+| Sort Images by Map | 😈 | Aesthetic choice. I think people who are really into their screenshot collection are advanced |
 
 
 
