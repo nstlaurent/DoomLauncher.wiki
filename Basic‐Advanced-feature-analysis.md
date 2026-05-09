@@ -7,6 +7,7 @@ Generally a feature is "advanced" if:
 * Requires knowledge of, or fiddling with the file system or archive structure
 
 # Main screen
+(1 / 6)
 | Feature | 😈 Advanced? | Comment |
 | ------- | ------------- | ------- |
 | Basic search | | |
@@ -18,6 +19,7 @@ Generally a feature is "advanced" if:
 | Game file count | | |
 
 # Main context menu
+(10 / 20)
 | Feature | 😈 Advanced? | Comment |
 | ------- | ------------- | ------- |
 | Add files | | |
@@ -43,18 +45,21 @@ Generally a feature is "advanced" if:
 
 # Library views
 ## Grid view
+(0 / 2)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Column sort | |  |
 | Column resize | | |
 
 ## Tile view
+(0 / 2)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Choose page size | |  |
 | Page navigation | |  |
 
 ## Tile context menu
+(8 / 16)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | View text file | 😈| While some WADs contain essential information in the text, we already get most of it through the sync process |
@@ -75,6 +80,7 @@ Generally a feature is "advanced" if:
 | Create Autoplay shortcut | |  |
 
 # Sidebar
+(0 / 2)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Title pic & screenshot carousel | | Awesome | 
@@ -82,6 +88,7 @@ Generally a feature is "advanced" if:
 | Description | | |
 
 # Files panel
+(12 / 19)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Screenshots | | Awesome | 
@@ -106,6 +113,7 @@ Generally a feature is "advanced" if:
 
 # Settings
 ## Configuration
+(9 / 14)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Id Games URL | 😈 | Selecting a safe place to download random internet things from is an advanced use case | 
@@ -125,6 +133,7 @@ Generally a feature is "advanced" if:
 
 
 ## Launch Settings
+(0 / 3)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Port | | | 
@@ -132,11 +141,13 @@ Generally a feature is "advanced" if:
 | Skill | | | 
 
 ## File Management
+(1 / 1)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | File management dropdown | 😈 | Important decision, but anything other than "Managed" is for special people | 
 
 ## View
+(0 / 3)
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Theme |   | Awesome | 
