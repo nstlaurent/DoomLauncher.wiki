@@ -114,7 +114,7 @@ Generally a feature is "advanced" if:
 | Screenshot capture directories | 😈 | If you're into screenshots, why not. But generally this is managed |
 | Game File Directory | 😈 | Useful for some. But generally this is managed |
 | Screenshot preview size | | If you're into screenshots, why not.  |
-| Show tab headers | | If you're into screenshots, why not.  |
+| Show tab headers | | Tabs are unwieldy beyond a certain number of Tags, important setting |
 | Copy Save files | 😈 | Not sure where we're at with save management, but DoomLauncher likes to be trusted to manage things. Most users would be happy with "Yes" |
 | Allow multiple play sessions | 😈 | This is a very odd use case |
 | Automatically pull titlpic | 😈 | Everyone loves title pics, is this a bandwidth-saving feature for users that like grid view? |
@@ -125,11 +125,23 @@ Generally a feature is "advanced" if:
 
 
 ## Launch Settings
+| Feature | 😈 Advanced? | Comment |
+| ------- | -------------- | ------- |
+| Port | | | 
+| IWad | | | 
+| Skill | | | 
 
 ## File Management
+| Feature | 😈 Advanced? | Comment |
+| ------- | -------------- | ------- |
+| File management dropdown | 😈 | Important decision, but anything other than "Managed" is for special people | 
 
 ## View
-
+| Feature | 😈 Advanced? | Comment |
+| ------- | -------------- | ------- |
+| Theme |   | Awesome | 
+| View type |   | Awesome | 
+| Visible views | | |
  
 
 
