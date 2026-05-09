@@ -8,7 +8,7 @@ Generally a feature is "advanced" if:
 
 # Main screen
 | Feature | 😈 Advanced? | Comment |
-| ------- | -------------- | ------- |
+| ------- | ------------- | ------- |
 | Basic search | | |
 | Advanced search - select fields, Include All | 😈 | Users should rarely need this. |
 | Tags sidebar | | |
@@ -19,6 +19,7 @@ Generally a feature is "advanced" if:
 
 # Main context menu
 | Feature | 😈 Advanced? | Comment |
+| ------- | ------------- | ------- |
 | Add files | | |
 | Add directory | | Use case is that you already have your own WAD stash, this is very common |
 | Add IWADs | 😈 | Official IWADs get auto-loaded from local Steam/Gog, and going off the rails with 3rd party IWads other than FreeDoom is pretty niche |
@@ -40,19 +41,20 @@ Generally a feature is "advanced" if:
 | Help | 😈 | Hear me out, we should try to get to a point where users do not require a document to read | 
 | Manual update | 😈 | Most users would prefer automatic updates from the main panel, I assume |
 
-# Grid view
+# Library views
+## Grid view
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Column sort | |  |
 | Column resize | | |
 
-# Tile view
+## Tile view
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | Choose page size | |  |
 | Page navigation | |  |
 
-# Tile context menu
+## Tile context menu
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
 | View text file | 😈| While some WADs contain essential information in the text, we already get most of it through the sync process |
@@ -102,7 +104,31 @@ Generally a feature is "advanced" if:
 | Copy All demos/saves | 😈 | Demos/saves rarely useful outside app |
 | Sort Images by Map | 😈 | Aesthetic choice. I think people who are really into their screenshot collection are advanced |
 
+# Settings
+## Configuration
+| Feature | 😈 Advanced? | Comment |
+| ------- | -------------- | ------- |
+| Id Games URL | 😈 | Selecting a safe place to download random internet things from is an advanced use case | 
+| Api Page | 😈 | Low-level and honestly dangerous to expose |
+| Mirror Url | 😈 | Good option to have, but not important for most |
+| Screenshot capture directories | 😈 | If you're into screenshots, why not. But generally this is managed |
+| Game File Directory | 😈 | Useful for some. But generally this is managed |
+| Screenshot preview size | | If you're into screenshots, why not.  |
+| Show tab headers | | If you're into screenshots, why not.  |
+| Copy Save files | 😈 | Not sure where we're at with save management, but DoomLauncher likes to be trusted to manage things. Most users would be happy with "Yes" |
+| Allow multiple play sessions | 😈 | This is a very odd use case |
+| Automatically pull titlpic | 😈 | Everyone loves title pics, is this a bandwidth-saving feature for users that like grid view? |
+| Show Play Dialog | | Pretty reasonable thing for users to have an opinion on |
+| Import screenshots | 😈 | Should be "yes" for almost everyone, DoomLauncher likes to manage things |
+| Show tooltip | | Pretty reasonable thing for users to have an opinion on |
+| Tile image size | | Pretty reasonable thing for users to have an opinion on |
 
+
+## Launch Settings
+
+## File Management
+
+## View
 
  
 
