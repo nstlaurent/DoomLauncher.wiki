@@ -17,6 +17,29 @@ Generally a feature is "advanced" if:
 | Update Available button | | |
 | Game file count | | |
 
+# Main context menu
+| Feature | 😈 Advanced? | Comment |
+| Add files | | |
+| Add directory | | Use case is that you already have your own WAD stash, this is very common |
+| Add IWADs | 😈 | Official IWADs get auto-loaded from local Steam/Gog, and going off the rails with 3rd party IWads other than FreeDoom is pretty niche |
+| Add files recursively | 😈 | Not clear how the motivation differs from the "Add directory", perhaps they can be one thing |
+| Load WADs from Steam or Gog | | |
+| Source Ports | | You need at least 1 source port, and many mods need something specific other than ZDoom. |
+| Utilities | 😈 | Most users will never need a utility |
+| Doom64 | 😈 | Most users will not be interested in Doom 64. (Maybe they should be!) |
+| Create Zip from Directory | 😈 | What is this for? |
+| Settings | | | 
+| Manage Tags | | |
+| Play | | | 
+| Play Random | | Awesome |
+| Sync status | 😈 | Low-level file/DB management thing. More app maturity over time = less need for stuff like this |
+| Generate Text File | 😈 | Seems like a level-creator thing? Limited interest to most users |
+| Cumulative statistics | | Awesome |
+| Global cumulative statistics | 😈 | What's the difference? Probably shouldn't need to choose between the two |
+| About | | | 
+| Help | 😈 | Hear me out, we should try to get to a point where users do not require a document to read | 
+| Manual update | 😈 | Most users would prefer automatic updates from the main panel, I assume |
+
 # Grid view
 | Feature | 😈 Advanced? | Comment |
 | ------- | -------------- | ------- |
