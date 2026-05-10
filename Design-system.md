@@ -14,7 +14,7 @@
   * Icons & buttons should remind users of Doom - eg blocky, like in-game switches, consistent style & colouring
   * Fonts need to be readable, but less readable Doomy fonts could be used for headings
 
-# Tile view research
+# Comparison with other media apps with tile views
 * Most similar apps have a full dedicated page rather than a sidebar
 * Almost every app has a hover control to play in one click
 * Every app has a hover effect to indicate that you can click on it, usually an enlargening animation, or colour or background change.
