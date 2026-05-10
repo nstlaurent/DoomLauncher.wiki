@@ -1,3 +1,4 @@
+# Introduction
 Because we are designing for both casual and advanced users, we need to understand which features are catering to which groups, so we can make the basic functionality more obvious and accessible, and the sharp edges and pointy scissors a bit harder to reach.
 
 Generally a feature is "advanced" if: 
@@ -5,6 +6,9 @@ Generally a feature is "advanced" if:
 * Includes low-level modification of database fields 
 * Allows irreversible destructive updates
 * Requires knowledge of, or fiddling with the file system or archive structure
+
+# Conclusion
+The context menus, Settings Form, Play Form, and File Panel are heavily laden with rarely used complexity. Rethinking the layout of these screens could provide a significantly simpler and more pleasant interface for most users most of the time, while retaining the flexibility and power when advanced users require it.
 
 # Main screen
 (1 / 6)
