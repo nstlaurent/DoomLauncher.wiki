@@ -43,6 +43,26 @@ Generally a feature is "advanced" if:
 | Help | 😈 | Hear me out, we should try to get to a point where users do not require a document to read | 
 | Manual update | 😈 | Most users would prefer automatic updates from the main panel, I assume |
 
+# Play form
+(9 / 14)
+| Feature | 😈 Advanced? | Comment |
+| ------- | ------------ | ------- |
+| Profile | 😈 | Most users won't need profiles, and they're pretty subtle & complicated in practice |
+| Port | | |
+| IWAD | | Hopefully we sync the right one most of the time, and usually changing this is an error. But it's still unavoidably a core concept |
+| Map/Skill | | |
+| Play/Record demo | 😈 | Demos are kind of niche, users will rarely want to interact with this |
+| Extra Params | 😈 | Niche |
+| Save statistics | 😈 | Everyone loves stats, but why would the answer ever be no? |
+| Load latest save | | Awesome |
+| Screen filter | 😈 | Niche |
+| Extra params only | 😈 | Niche |
+| Additional files (Gameplay mods) |  | Playing around with gameplay mods like Brutal Doom is part of the fun of Doom modding |
+| Additional files (generic use) | 😈 | Most wads run fine without extra files. It's for when you've got this one cranky mod that has a bunch of wad files and they have to be in order and you have to select DEH files, etc | 
+| Select Individual files | 😈 |  |
+| Remember settings | 😈 | Useful feature, but why would you ever say no? |
+
+
 # Library views
 ## Grid view
 (0 / 2)
