@@ -1,5 +1,5 @@
 # Analysis
-* Most similar apps have a full dedicated page rather than a sidebar
+* Most similar apps have a full dedicated page for each tile rather than a sidebar
 * Almost every app has a hover control to play in one click
 * Every app has a hover effect to indicate that you can click on it, usually an enlargening animation, or colour or background change.
 * Primary text, if not embedded in image, is always white, sans-serif and left aligned. 
